@@ -4,7 +4,7 @@
   "population_mio": 5.5,
   "source_monthly": "ECB STS + ACEA seasonal estimates",
   "source_annual": "Eurostat road_eqr_carpda + ACEA 2025",
-  "last_updated": "2026-12-02T05:09:29.362358+00:00",
+  "last_updated": "2026-12-03T05:49:58.507624+00:00",
   "monthly": {
     "labels": [
       "2015-01",
@@ -358,7 +358,7 @@
       12938,
       15253,
       14808,
-      12074
+      12704
     ],
     "other": [
       242,
@@ -371,7 +371,7 @@
       1699,
       1812,
       1930,
-      1681
+      1676
     ]
   },
   "ytd": {
